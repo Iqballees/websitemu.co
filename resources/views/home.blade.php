@@ -289,6 +289,22 @@
   .std .pill-btn{background:#fff;color:var(--ink)}.std .pill-btn .dot{background:var(--ink);color:#fff}
   .std .pill-btn:hover{background:var(--sky)}
   .prem .pill-btn{background:#2B1F03;color:var(--gold-1)}.prem .pill-btn .dot{background:var(--gold-1);color:#2B1F03}
+  /* enterprise */
+  .ent{position:relative;overflow:hidden;margin-top:12px;border-radius:var(--r-lg);padding:40px 40px 36px;color:#fff;
+    background:radial-gradient(520px 320px at 100% 0%,rgba(91,200,250,.35),transparent 70%),radial-gradient(420px 300px at 0% 100%,rgba(47,123,246,.35),transparent 70%),linear-gradient(135deg,var(--dark) 0%,var(--navy-deep) 55%,var(--navy) 100%);
+    display:grid;grid-template-columns:1fr 1.35fr;gap:40px;align-items:center;--ck-bg:rgba(91,200,250,.2);--ck-fg:var(--sky);transition:transform .45s var(--ease),box-shadow .45s}
+  .ent:hover{transform:translateY(-4px);box-shadow:0 30px 60px -40px rgba(10,15,44,.6)}
+  .ent::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:22px 22px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70%);mask-image:linear-gradient(90deg,transparent,#000 70%);pointer-events:none}
+  .ent > *{position:relative}
+  .ent .badge{background:rgba(255,255,255,.12);color:var(--sky);border:1px solid rgba(91,200,250,.35)}
+  .ent h3{font-size:clamp(30px,3.2vw,42px);font-weight:600;letter-spacing:-.04em;line-height:1.05;margin:18px 0 12px}
+  .ent-lead{font-size:15.5px;color:rgba(255,255,255,.7);max-width:420px}
+  .ent-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:22px 0 24px;font-size:15px;color:rgba(255,255,255,.6)}
+  .ent-price b{white-space:nowrap;font-size:24px;font-weight:600;color:#fff;letter-spacing:-.03em}
+  .ent ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;font-size:14.5px}
+  .ent li{display:flex;gap:10px;align-items:flex-start;line-height:1.45}
+  .ent li svg{width:18px;height:18px;flex:none;margin-top:1px}
+  .ent li.hl{font-weight:700}
   .extra{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;margin-top:12px}
   .addon,.terms{background:var(--surface);border-radius:var(--r-lg);padding:30px}
   .addon h3{font-size:20px;letter-spacing:-.02em;margin-bottom:10px}
@@ -379,6 +395,7 @@
     .hero-card{grid-column:1 / -1;justify-self:start}
     .tiles{grid-template-columns:repeat(4,1fr)}
     .price-grid{grid-template-columns:1fr 1fr}
+    .ent{grid-template-columns:1fr;gap:28px}
     .why-row{grid-template-columns:1fr 1fr}
     .why-big{grid-column:1 / -1;min-height:260px}
     .foot{grid-template-columns:1fr 1fr}
@@ -430,6 +447,9 @@
     .why-big,.stat{min-height:0;gap:40px}
     .services,.contact{margin-left:6px;margin-right:6px;border-radius:22px}
     .steps,.price-grid{grid-template-columns:1fr}
+    .ent{grid-template-columns:1fr;gap:26px;padding:30px 22px}
+    .ent ul{grid-template-columns:1fr}
+    .ent .pill-btn{width:100%;justify-content:space-between}
     .step{min-height:240px}
     .addon,.terms,.form-card{padding:24px 20px}
     .addon-row{flex-direction:column;gap:2px}
@@ -600,7 +620,7 @@
         </div>
         <div class="stat reveal">
           <div class="num"><span class="count" data-to="4">4</span></div>
-          <div><h4>Pilihan paket</h4><p>Dari Starter Rp800rb sampai Premium dengan desain custom di Figma.</p></div>
+          <div><h4>Pilihan paket</h4><p>Dari Starter Rp800rb sampai Enterprise untuk sistem custom berskala besar.</p></div>
         </div>
         <div class="stat-pair">
           <div class="stat reveal"><div class="num"><span class="count" data-to="50">50</span><sup>%</sup></div><h4>DP di awal, sisanya sebelum live</h4></div>
@@ -656,7 +676,7 @@
           <div>
             <button class="acc-btn" aria-expanded="false"><h3>Logo Gratis</h3><span class="plus" aria-hidden="true"></span></button>
             <div class="acc-panel"><div><div class="acc-inner">
-              <p>Belum punya logo? Kami buatkan sekalian. Berlaku di semua paket, dari Starter sampai Premium.</p>
+              <p>Belum punya logo? Kami buatkan sekalian. Berlaku di semua paket, dari Starter sampai Enterprise.</p>
               <div><small>Semua paket</small><div class="tags"><span>Free logo</span><span>File siap pakai</span></div></div>
             </div></div></div>
           </div>
@@ -802,6 +822,27 @@
           <a class="pill-btn wa-link" href="https://wa.me/6285863812073" data-msg="Halo websitemu.co, saya tertarik dengan paket Premium (Rp3,5jt).">Pilih Premium <span class="dot"><svg><use href="#arrow"/></svg></span></a>
         </div>
       </div>
+      <div class="ent reveal">
+        <div>
+          <span class="badge">Enterprise</span>
+          <h3>Butuh sistem yang lebih besar?</h3>
+          <p class="ent-lead">Untuk perusahaan, instansi, dan bisnis yang butuh website atau aplikasi web custom, dengan fitur dan skala sesuai kebutuhan.</p>
+          <div class="ent-price"><b>Harga custom</b> sesuai kebutuhan proyek</div>
+          <a class="pill-btn pb-wa wa wa-link" href="https://wa.me/6285863812073" data-msg="Halo websitemu.co, saya tertarik dengan paket Enterprise. Boleh diskusi kebutuhan proyek saya?">Hubungi kami <span class="dot"><svg><use href="#wa"/></svg></span></a>
+        </div>
+        <ul>
+          <li><svg><use href="#ck"/></svg>Desain &amp; fitur custom sepenuhnya</li>
+          <li><svg><use href="#ck"/></svg>Jumlah halaman tanpa batas</li>
+          <li><svg><use href="#ck"/></svg>Panel admin untuk kelola konten sendiri</li>
+          <li><svg><use href="#ck"/></svg>Sistem custom: booking, katalog, membership, dll.</li>
+          <li><svg><use href="#ck"/></svg>Integrasi payment gateway &amp; API</li>
+          <li><svg><use href="#ck"/></svg>Website multi-bahasa</li>
+          <li><svg><use href="#ck"/></svg>Hosting &amp; kapasitas sesuai kebutuhan</li>
+          <li><svg><use href="#ck"/></svg>Optimasi kecepatan &amp; keamanan</li>
+          <li><svg><use href="#ck"/></svg>Maintenance &amp; dukungan prioritas</li>
+          <li class="hl"><svg><use href="#ck"/></svg>Free logo</li>
+        </ul>
+      </div>
       <div class="extra">
         <div class="addon reveal">
           <h3>Layanan tambahan</h3>
@@ -880,6 +921,7 @@
               <option>Basic (Rp1,5jt)</option>
               <option>Standar (Rp2jt)</option>
               <option>Premium (Rp3,5jt)</option>
+              <option>Enterprise (harga custom)</option>
             </select>
           </div>
           <div class="field"><label for="fMsg">Pesan</label><textarea id="fMsg" name="pesan" placeholder="Ceritakan kebutuhan website Anda"></textarea></div>
@@ -910,6 +952,7 @@
             <li><a href="#paket">Basic</a></li>
             <li><a href="#paket">Standar</a></li>
             <li><a href="#paket">Premium</a></li>
+            <li><a href="#paket">Enterprise</a></li>
           </ul>
         </div>
         <div>
